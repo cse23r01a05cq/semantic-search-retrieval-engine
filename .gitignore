@@ -1,0 +1,32 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Generated indexes and database
+backend/indexes/*.faiss
+backend/indexes/*.pkl
+backend/indexes/*.json
+backend/data/*.db
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+backend/indexes/*.bin
